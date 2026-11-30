@@ -52,17 +52,3 @@ Cadastros, medicamentos, triagens, prescrições e preferências são gravados n
 
 As verificações dependem exclusivamente dos limites e informações preenchidos na base local de medicamentos. Elas não validam uma prescrição contra fontes clínicas externas e não cobrem automaticamente todos os riscos farmacológicos. Um alerta ou a ausência dele não deve ser interpretado como autorização clínica.
 
-## Manutenção da documentação de configuração
-
-Para sincronizar os responsáveis e descrições da planilha `docs/gc/tabela_mudanças.csv` com os arquivos do projeto, execute manualmente:
-
-```bash
-python3 tools/sync_ics.py
-```
-
-Para acompanhar alterações nos arquivos monitorados durante o desenvolvimento:
-
-```bash
-python3 tools/sync_ics.py --watch
-```
-O workflow do GitHub é separado do sincronizador local: em pushes para `main`, atualiza `docs/gc/tabela_mudancas.csv` com os commits e arquivos alterados, usando a API do GitHub.
