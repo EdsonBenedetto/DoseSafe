@@ -52,8 +52,17 @@ Cadastros, medicamentos, triagens, prescrições e preferências são gravados n
 
 As verificações dependem exclusivamente dos limites e informações preenchidos na base local de medicamentos. Elas não validam uma prescrição contra fontes clínicas externas e não cobrem automaticamente todos os riscos farmacológicos. Um alerta ou a ausência dele não deve ser interpretado como autorização clínica.
 
-## Histórico de mudanças e itens de configuração
+## Manutenção da documentação de configuração
 
-`docs/gc/tabela_mudancas.csv` é o histórico de mudanças do repositório. Em pushes para `main`, o workflow `.github/workflows/commits.yml` acrescenta ao CSV os commits e arquivos alterados, consultando a API do GitHub.
+Para sincronizar os responsáveis e descrições da planilha `docs/gc/tabela_mudanças.csv` com os arquivos do projeto, execute manualmente:
 
-`docs/gc/Lista_ics.xlsx` é a planilha de itens de configuração.
+```bash
+python3 tools/sync_ics.py
+```
+
+Para acompanhar alterações nos arquivos monitorados durante o desenvolvimento:
+
+```bash
+python3 tools/sync_ics.py --watch
+```
+O workflow do GitHub é separado do sincronizador local: em pushes para `main`, atualiza `docs/gc/tabela_mudancas.csv` com os commits e arquivos alterados, usando a API do GitHub.
