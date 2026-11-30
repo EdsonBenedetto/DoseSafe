@@ -1,39 +1,240 @@
-Data,Autor,Mensagem,Hash,Link
-2026-09-23 17:59:14 -0300,Edson Brahyn,Initial commit,eb94e6ade5db615034986b85b1623162c8a6772f,
-2026-09-23 22:00:37 -0300,Edson Brahyn,Nova pasta,1fc399ecedbd44de1a1450393b2760b4dcbf3aac,
-2026-09-23 22:02:37 -0300,Edson Brahyn,Adicionando readme,0d49f27fb285c17a3458e16561d3a5a5b1bef3bf,
-2026-09-24 16:27:43 -0300,Edson Brahyn,Doc requisitos,eca12485e20610e808f4cfc528f1d7898714f0b3,
-2026-09-27 16:07:52 -0400,Luarbtw,estrutura inicial,001bbb50bc09750ff0206567a0bfa5b7a9651a31,
-2026-09-27 22:23:27 -0400,Vinicius Martins,Front,7be13d2fe50a51e106d915b2e707f1d09a4d281b,
-2026-09-27 22:40:17 -0300,Edson Brahyn,front + requisitos atualizados,fa0955059a723ec1c24fc39fd92440c9ce970e5b,
-2026-09-27 23:33:16 -0400,eduardoiglesias-gif,Alteração para a senha ser cadastrada junto com o cadastro do funcionario.,ac76a49aff71d4edd4fa5bae341262f1b3b9b066,
-2026-09-29 21:23:14 -0400,eduardoiglesias-gif,Alterações para cadastrar remedios e suas restrições,3d270db54e83ee46570d4ab181086a5bbbabebfa,
-2026-11-02 19:32:30 -0300,Edson Brahyn,reorganizando estrutura de diretorios e documentaca,d25510fb0d867023952c23d31ac83575363128fa,
-2026-11-08 00:11:55 -0400,Edson Brahyn,Merge pull request #1 from EdsonBenedetto/refactor/taxonomia-diretorios,2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,
-2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,
-2026-11-21 15:13:23 -0400,Luarbtw,tema escuro adicionado ao css,933a38c2cce3946d6b445d06db9d0d0fb60330a8,
-2026-11-21 16:53:13 -0400,Luarbtw,adicionada sincronização da lista_ics.xlsx,46ba69decfe91a2552a879f110875e6d8b977ad8,
-2026-11-21 17:04:22 -0400,Luarbtw,automação das sincronizações,7a30704e54a9af806f1722448256428f6ec7988e,
-2026-11-21 17:15:34 -0400,Luarbtw,correção na tabela,517b2d9b22218defe67781a2a71d6ccf1e18802e,
-2026-11-21 17:39:21 -0400,Luarbtw,nome de arquivo html atualizado,0a77e3d39b54a968b95527c783740ff642e1f62c,
-2026-11-21 17:42:17 -0400,Luarbtw,correção da tabela,1b49be2512aa6d2482cbd5cd197aa39a4f0434ff,
-2026-11-21 17:44:01 -0400,Luarbtw,.,fed9bac06a9462c29aedf85f8f6d33dce0dbe65c,
-2026-11-22 16:37:10 -0300,Edson Brahyn,Atualizando plano_projeto e doc_requisitos,77e097785602896c68d4d228ace0d77c21bad693,
-2026-11-24 21:03:15 -0400,Luarbtw,"corrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,
-2026-11-24 21:06:53 -0400,Luarbtw,atualização da lista de mudanças,d931ec89f936a8a54e4c0c01c3bd531f58c7edff,
-2026-11-24 21:30:38 -0400,Luarbtw,atualização da tabela_mudanças,ac12fafba7b11d77251e390ccc79c836b7954bc3,
-2026-11-24 21:37:30 -0400,Luarbtw,atualização dos de triagem-hospitalar,8b0f19e73a47f1c03668b154191da30998437d4e,
-2026-11-24 21:40:38 -0400,Luarbtw,tabela atualizada,18417f2f9cd485958fc35a3be2004deb0b99a01d,
-2026-11-24 22:10:42 -0300,Edson Brahyn,Versões nova no docss,7a48ec95a0dfe27fb186b66e989dbb5678809cce,
-2026-11-25 09:31:09 -0300,Edson Brahyn,Revisão final,e5117310d1c455891759e4a83f3773b9ac72a3f8,
-2026-11-27 15:39:26 -0300,Edson Brahyn,mudança de nomeclatura,b3433c83e6c1be8910a742418c98c2312ac0fbf0,
-2026-11-27 16:42:42 -0300,Edson Brahyn,"docs(ics): adiciona colunas, novos itens e atualiza versoes na tabela",9ce3475545085c478de95e4cc1fa425f505e0373,
-2026-11-27 19:04:58 -0400,Felipe Andrade Salem,Formulario_Solicitacao_de_Mudanca.xlsx,1ab27f433486f673601f7296f301aea8a4315459,
-2026-11-27 19:24:23 -0400,Vinicius Martins,Atualizando,2c46dbd18dffc1b82edf71f01cd60d20cb27cf46,
-2026-11-27 20:01:52 -0400,Felipe Andrade Salem,Delete docs/gc/Formulario_Solicitacao_de_Mudanca.xlsx,99965c870b9d43d7ca9bd51b95b43caf74376674,
-2026-11-27 20:20:20 -0400,Vinicius Martins,Criação da pasta tests para casos de testes da documentação relacionada,46b0a9ee2bc12800a72ece0c1863e7a26774f5d4,aaa
-2026-11-28 01:36:26 -0400,Felipe Andrade Salem,Add files via upload  Nova versão 2.0 do ERS adcionada. ,7428162fa0cfc3a901e5d57f7bdd99d3496f6fd8,
-2026-11-28 01:35:38 -0400,Felipe Andrade Salem,Atualização do ERS  Criação da pasta Requisitos ,fce11f0a199b5e27fbe1d177a539e68a4896f4bc,
-2026-11-27 22:02:12 -0400,"Luarbtw",".yml atualizado ","a1a72ed040cf31b24c9e82bd896675f5f9f874a5","https://github.com/EdsonBenedetto/DoseSafe/commit/a1a72ed040cf31b24c9e82bd896675f5f9f874a5"
-"2026-11-27 22:20:47 -0400","Edson brahyn","Atualizando ","12fb3c1260cd1b34a0ddb402bcb1c050d3ef7372","https://github.com/EdsonBenedetto/DoseSafe/commit/12fb3c1260cd1b34a0ddb402bcb1c050d3ef7372"
-"2026-11-27 22:42:44 -0400","Edson brahyn","Merge branch 'main' of https://github.com/EdsonBenedetto/DoseSafe ","25b4140a4db5c955bccebb1b536d269c8c34f9f6","https://github.com/EdsonBenedetto/DoseSafe/commit/25b4140a4db5c955bccebb1b536d269c8c34f9f6"
+﻿Data,Autor,Mensagem,Hash,Link,Arquivo alterado,Tipo de alteração
+2026-09-23 16:59:14 -0400,Brahyn,Initial commit,eb94e6ade5db615034986b85b1623162c8a6772f,https://github.com/EdsonBenedetto/DoseSafe/commit/eb94e6ade5db615034986b85b1623162c8a6772f,README.md,Criação
+2026-09-23 21:00:37 -0400,Edson brahyn,Nova pasta,1fc399ecedbd44de1a1450393b2760b4dcbf3aac,https://github.com/EdsonBenedetto/DoseSafe/commit/1fc399ecedbd44de1a1450393b2760b4dcbf3aac,Docs/Gerenciamento_ICS.xlsx,Criação
+2026-09-23 21:00:37 -0400,Edson brahyn,Nova pasta,1fc399ecedbd44de1a1450393b2760b4dcbf3aac,https://github.com/EdsonBenedetto/DoseSafe/commit/1fc399ecedbd44de1a1450393b2760b4dcbf3aac,Docs/plano de projeto.docx,Criação
+2026-09-23 21:02:37 -0400,Edson brahyn,Adicionando readme,0d49f27fb285c17a3458e16561d3a5a5b1bef3bf,https://github.com/EdsonBenedetto/DoseSafe/commit/0d49f27fb285c17a3458e16561d3a5a5b1bef3bf,README.md,Modificação
+2026-09-24 15:27:43 -0400,Edson brahyn,Doc requisitos,eca12485e20610e808f4cfc528f1d7898714f0b3,https://github.com/EdsonBenedetto/DoseSafe/commit/eca12485e20610e808f4cfc528f1d7898714f0b3,Docs/Doc requisitos.docx,Criação
+2026-09-27 16:07:52 -0400,Luarbtw,estrutura inicial,001bbb50bc09750ff0206567a0bfa5b7a9651a31,https://github.com/EdsonBenedetto/DoseSafe/commit/001bbb50bc09750ff0206567a0bfa5b7a9651a31,docs/Doc requisitos.docx → Docs/Doc requisitos.docx,Renomeação
+2026-09-27 16:07:52 -0400,Luarbtw,estrutura inicial,001bbb50bc09750ff0206567a0bfa5b7a9651a31,https://github.com/EdsonBenedetto/DoseSafe/commit/001bbb50bc09750ff0206567a0bfa5b7a9651a31,docs/Gerenciamento_ICS.xlsx → Docs/Gerenciamento_ICS.xlsx,Renomeação
+2026-09-27 16:07:52 -0400,Luarbtw,estrutura inicial,001bbb50bc09750ff0206567a0bfa5b7a9651a31,https://github.com/EdsonBenedetto/DoseSafe/commit/001bbb50bc09750ff0206567a0bfa5b7a9651a31,docs/plano de projeto.docx → Docs/plano de projeto.docx,Renomeação
+2026-09-27 16:07:52 -0400,Luarbtw,estrutura inicial,001bbb50bc09750ff0206567a0bfa5b7a9651a31,https://github.com/EdsonBenedetto/DoseSafe/commit/001bbb50bc09750ff0206567a0bfa5b7a9651a31,tests/README.md,Criação
+2026-09-27 21:40:17 -0400,Edson brahyn,front + requisitos atualizados,fa0955059a723ec1c24fc39fd92440c9ce970e5b,https://github.com/EdsonBenedetto/DoseSafe/commit/fa0955059a723ec1c24fc39fd92440c9ce970e5b,Front/auth.js,Criação
+2026-09-27 21:40:17 -0400,Edson brahyn,front + requisitos atualizados,fa0955059a723ec1c24fc39fd92440c9ce970e5b,https://github.com/EdsonBenedetto/DoseSafe/commit/fa0955059a723ec1c24fc39fd92440c9ce970e5b,docs/Doc requisitos.docx,Exclusão
+2026-09-27 21:40:17 -0400,Edson brahyn,front + requisitos atualizados,fa0955059a723ec1c24fc39fd92440c9ce970e5b,https://github.com/EdsonBenedetto/DoseSafe/commit/fa0955059a723ec1c24fc39fd92440c9ce970e5b,docs/front-end/DOCUMENTO DE REQUISITOS 1.1.pdf,Criação
+2026-09-27 22:23:27 -0400,Vinicius Martins,Front,7be13d2fe50a51e106d915b2e707f1d09a4d281b,https://github.com/EdsonBenedetto/DoseSafe/commit/7be13d2fe50a51e106d915b2e707f1d09a4d281b,Front/admin-funcionarios.html,Criação
+2026-09-27 22:23:27 -0400,Vinicius Martins,Front,7be13d2fe50a51e106d915b2e707f1d09a4d281b,https://github.com/EdsonBenedetto/DoseSafe/commit/7be13d2fe50a51e106d915b2e707f1d09a4d281b,Front/central-enfermagem.html,Criação
+2026-09-27 22:23:27 -0400,Vinicius Martins,Front,7be13d2fe50a51e106d915b2e707f1d09a4d281b,https://github.com/EdsonBenedetto/DoseSafe/commit/7be13d2fe50a51e106d915b2e707f1d09a4d281b,Front/dosesafe-login.html,Criação
+2026-09-27 22:23:27 -0400,Vinicius Martins,Front,7be13d2fe50a51e106d915b2e707f1d09a4d281b,https://github.com/EdsonBenedetto/DoseSafe/commit/7be13d2fe50a51e106d915b2e707f1d09a4d281b,Front/inicio.html,Criação
+2026-09-27 22:23:27 -0400,Vinicius Martins,Front,7be13d2fe50a51e106d915b2e707f1d09a4d281b,https://github.com/EdsonBenedetto/DoseSafe/commit/7be13d2fe50a51e106d915b2e707f1d09a4d281b,Front/prescricao-enfermaria.html,Criação
+2026-09-27 22:23:27 -0400,Vinicius Martins,Front,7be13d2fe50a51e106d915b2e707f1d09a4d281b,https://github.com/EdsonBenedetto/DoseSafe/commit/7be13d2fe50a51e106d915b2e707f1d09a4d281b,Front/prescricao-medica.html,Criação
+2026-09-27 22:23:27 -0400,Vinicius Martins,Front,7be13d2fe50a51e106d915b2e707f1d09a4d281b,https://github.com/EdsonBenedetto/DoseSafe/commit/7be13d2fe50a51e106d915b2e707f1d09a4d281b,Front/triagem-hospitalar (2).html,Criação
+2026-09-27 23:33:16 -0400,eduardoiglesias-gif,Alteração para a senha ser cadastrada junto com o cadastro do funcionario.,ac76a49aff71d4edd4fa5bae341262f1b3b9b066,https://github.com/EdsonBenedetto/DoseSafe/commit/ac76a49aff71d4edd4fa5bae341262f1b3b9b066,Front/admin-funcionarios.html,Modificação
+2026-09-29 21:23:14 -0400,eduardoiglesias-gif,Alterações para cadastrar remedios e suas restrições,3d270db54e83ee46570d4ab181086a5bbbabebfa,https://github.com/EdsonBenedetto/DoseSafe/commit/3d270db54e83ee46570d4ab181086a5bbbabebfa,Front/admin-funcionarios.html,Modificação
+2026-09-29 21:23:14 -0400,eduardoiglesias-gif,Alterações para cadastrar remedios e suas restrições,3d270db54e83ee46570d4ab181086a5bbbabebfa,https://github.com/EdsonBenedetto/DoseSafe/commit/3d270db54e83ee46570d4ab181086a5bbbabebfa,Front/central-enfermagem.html,Modificação
+2026-09-29 21:23:14 -0400,eduardoiglesias-gif,Alterações para cadastrar remedios e suas restrições,3d270db54e83ee46570d4ab181086a5bbbabebfa,https://github.com/EdsonBenedetto/DoseSafe/commit/3d270db54e83ee46570d4ab181086a5bbbabebfa,Front/medicamentos.js,Criação
+2026-09-29 21:23:14 -0400,eduardoiglesias-gif,Alterações para cadastrar remedios e suas restrições,3d270db54e83ee46570d4ab181086a5bbbabebfa,https://github.com/EdsonBenedetto/DoseSafe/commit/3d270db54e83ee46570d4ab181086a5bbbabebfa,Front/prescricao-enfermaria.html,Modificação
+2026-09-29 21:23:14 -0400,eduardoiglesias-gif,Alterações para cadastrar remedios e suas restrições,3d270db54e83ee46570d4ab181086a5bbbabebfa,https://github.com/EdsonBenedetto/DoseSafe/commit/3d270db54e83ee46570d4ab181086a5bbbabebfa,Front/prescricao-medica.html,Modificação
+2026-11-02 18:32:30 -0400,Edson brahyn,reorganizando estrutura de diretorios e documentaca,d25510fb0d867023952c23d31ac83575363128fa,https://github.com/EdsonBenedetto/DoseSafe/commit/d25510fb0d867023952c23d31ac83575363128fa,.gitignore,Criação
+2026-11-02 18:32:30 -0400,Edson brahyn,reorganizando estrutura de diretorios e documentaca,d25510fb0d867023952c23d31ac83575363128fa,https://github.com/EdsonBenedetto/DoseSafe/commit/d25510fb0d867023952c23d31ac83575363128fa,docs/Gerenciamento_ICS.xlsx → docs/gc/lista_ics.xlsx,Renomeação
+2026-11-02 18:32:30 -0400,Edson brahyn,reorganizando estrutura de diretorios e documentaca,d25510fb0d867023952c23d31ac83575363128fa,https://github.com/EdsonBenedetto/DoseSafe/commit/d25510fb0d867023952c23d31ac83575363128fa,docs/plano de projeto.docx → docs/gerencia_projeto/plano_projeto.docx,Renomeação
+2026-11-02 18:32:30 -0400,Edson brahyn,reorganizando estrutura de diretorios e documentaca,d25510fb0d867023952c23d31ac83575363128fa,https://github.com/EdsonBenedetto/DoseSafe/commit/d25510fb0d867023952c23d31ac83575363128fa,docs/front-end/DOCUMENTO DE REQUISITOS 1.1.pdf → docs/requisitos/doc_requisitos.pdf,Renomeação
+2026-11-02 18:32:30 -0400,Edson brahyn,reorganizando estrutura de diretorios e documentaca,d25510fb0d867023952c23d31ac83575363128fa,https://github.com/EdsonBenedetto/DoseSafe/commit/d25510fb0d867023952c23d31ac83575363128fa,Front/auth.js → src/js/auth.js,Renomeação
+2026-11-02 18:32:30 -0400,Edson brahyn,reorganizando estrutura de diretorios e documentaca,d25510fb0d867023952c23d31ac83575363128fa,https://github.com/EdsonBenedetto/DoseSafe/commit/d25510fb0d867023952c23d31ac83575363128fa,Front/medicamentos.js → src/js/medicamentos.js,Renomeação
+2026-11-02 18:32:30 -0400,Edson brahyn,reorganizando estrutura de diretorios e documentaca,d25510fb0d867023952c23d31ac83575363128fa,https://github.com/EdsonBenedetto/DoseSafe/commit/d25510fb0d867023952c23d31ac83575363128fa,Front/admin-funcionarios.html → src/pages/admin-funcionarios.html,Renomeação
+2026-11-02 18:32:30 -0400,Edson brahyn,reorganizando estrutura de diretorios e documentaca,d25510fb0d867023952c23d31ac83575363128fa,https://github.com/EdsonBenedetto/DoseSafe/commit/d25510fb0d867023952c23d31ac83575363128fa,Front/central-enfermagem.html → src/pages/central-enfermagem.html,Renomeação
+2026-11-02 18:32:30 -0400,Edson brahyn,reorganizando estrutura de diretorios e documentaca,d25510fb0d867023952c23d31ac83575363128fa,https://github.com/EdsonBenedetto/DoseSafe/commit/d25510fb0d867023952c23d31ac83575363128fa,Front/inicio.html → src/pages/inicio.html,Renomeação
+2026-11-02 18:32:30 -0400,Edson brahyn,reorganizando estrutura de diretorios e documentaca,d25510fb0d867023952c23d31ac83575363128fa,https://github.com/EdsonBenedetto/DoseSafe/commit/d25510fb0d867023952c23d31ac83575363128fa,Front/dosesafe-login.html → src/pages/login.html,Renomeação
+2026-11-02 18:32:30 -0400,Edson brahyn,reorganizando estrutura de diretorios e documentaca,d25510fb0d867023952c23d31ac83575363128fa,https://github.com/EdsonBenedetto/DoseSafe/commit/d25510fb0d867023952c23d31ac83575363128fa,Front/prescricao-enfermaria.html → src/pages/prescricao-enfermaria.html,Renomeação
+2026-11-02 18:32:30 -0400,Edson brahyn,reorganizando estrutura de diretorios e documentaca,d25510fb0d867023952c23d31ac83575363128fa,https://github.com/EdsonBenedetto/DoseSafe/commit/d25510fb0d867023952c23d31ac83575363128fa,Front/prescricao-medica.html → src/pages/prescricao-medica.html,Renomeação
+2026-11-02 18:32:30 -0400,Edson brahyn,reorganizando estrutura de diretorios e documentaca,d25510fb0d867023952c23d31ac83575363128fa,https://github.com/EdsonBenedetto/DoseSafe/commit/d25510fb0d867023952c23d31ac83575363128fa,Front/triagem-hospitalar (2).html → src/pages/triagem-hospitalar (2).html,Renomeação
+2026-11-08 00:11:55 -0400,Brahyn,"Merge pull request #1 from EdsonBenedetto/refactor/taxonomia-diretorios
+
+reorganizando estrutura de diretorios e documentaca",2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,https://github.com/EdsonBenedetto/DoseSafe/commit/2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,.gitignore,Criação
+2026-11-08 00:11:55 -0400,Brahyn,"Merge pull request #1 from EdsonBenedetto/refactor/taxonomia-diretorios
+
+reorganizando estrutura de diretorios e documentaca",2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,https://github.com/EdsonBenedetto/DoseSafe/commit/2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,docs/Gerenciamento_ICS.xlsx → docs/gc/lista_ics.xlsx,Renomeação
+2026-11-08 00:11:55 -0400,Brahyn,"Merge pull request #1 from EdsonBenedetto/refactor/taxonomia-diretorios
+
+reorganizando estrutura de diretorios e documentaca",2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,https://github.com/EdsonBenedetto/DoseSafe/commit/2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,docs/plano de projeto.docx → docs/gerencia_projeto/plano_projeto.docx,Renomeação
+2026-11-08 00:11:55 -0400,Brahyn,"Merge pull request #1 from EdsonBenedetto/refactor/taxonomia-diretorios
+
+reorganizando estrutura de diretorios e documentaca",2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,https://github.com/EdsonBenedetto/DoseSafe/commit/2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,docs/front-end/DOCUMENTO DE REQUISITOS 1.1.pdf → docs/requisitos/doc_requisitos.pdf,Renomeação
+2026-11-08 00:11:55 -0400,Brahyn,"Merge pull request #1 from EdsonBenedetto/refactor/taxonomia-diretorios
+
+reorganizando estrutura de diretorios e documentaca",2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,https://github.com/EdsonBenedetto/DoseSafe/commit/2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,Front/auth.js → src/js/auth.js,Renomeação
+2026-11-08 00:11:55 -0400,Brahyn,"Merge pull request #1 from EdsonBenedetto/refactor/taxonomia-diretorios
+
+reorganizando estrutura de diretorios e documentaca",2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,https://github.com/EdsonBenedetto/DoseSafe/commit/2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,Front/medicamentos.js → src/js/medicamentos.js,Renomeação
+2026-11-08 00:11:55 -0400,Brahyn,"Merge pull request #1 from EdsonBenedetto/refactor/taxonomia-diretorios
+
+reorganizando estrutura de diretorios e documentaca",2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,https://github.com/EdsonBenedetto/DoseSafe/commit/2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,Front/admin-funcionarios.html → src/pages/admin-funcionarios.html,Renomeação
+2026-11-08 00:11:55 -0400,Brahyn,"Merge pull request #1 from EdsonBenedetto/refactor/taxonomia-diretorios
+
+reorganizando estrutura de diretorios e documentaca",2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,https://github.com/EdsonBenedetto/DoseSafe/commit/2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,Front/central-enfermagem.html → src/pages/central-enfermagem.html,Renomeação
+2026-11-08 00:11:55 -0400,Brahyn,"Merge pull request #1 from EdsonBenedetto/refactor/taxonomia-diretorios
+
+reorganizando estrutura de diretorios e documentaca",2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,https://github.com/EdsonBenedetto/DoseSafe/commit/2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,Front/inicio.html → src/pages/inicio.html,Renomeação
+2026-11-08 00:11:55 -0400,Brahyn,"Merge pull request #1 from EdsonBenedetto/refactor/taxonomia-diretorios
+
+reorganizando estrutura de diretorios e documentaca",2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,https://github.com/EdsonBenedetto/DoseSafe/commit/2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,Front/dosesafe-login.html → src/pages/login.html,Renomeação
+2026-11-08 00:11:55 -0400,Brahyn,"Merge pull request #1 from EdsonBenedetto/refactor/taxonomia-diretorios
+
+reorganizando estrutura de diretorios e documentaca",2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,https://github.com/EdsonBenedetto/DoseSafe/commit/2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,Front/prescricao-enfermaria.html → src/pages/prescricao-enfermaria.html,Renomeação
+2026-11-08 00:11:55 -0400,Brahyn,"Merge pull request #1 from EdsonBenedetto/refactor/taxonomia-diretorios
+
+reorganizando estrutura de diretorios e documentaca",2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,https://github.com/EdsonBenedetto/DoseSafe/commit/2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,Front/prescricao-medica.html → src/pages/prescricao-medica.html,Renomeação
+2026-11-08 00:11:55 -0400,Brahyn,"Merge pull request #1 from EdsonBenedetto/refactor/taxonomia-diretorios
+
+reorganizando estrutura de diretorios e documentaca",2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,https://github.com/EdsonBenedetto/DoseSafe/commit/2f94c14b7bfa004b233f3e3fb707f9d9a3b5b50e,Front/triagem-hospitalar (2).html → src/pages/triagem-hospitalar (2).html,Renomeação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,README.md,Modificação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/css/admin-funcionarios.css,Criação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/css/base.css,Criação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/css/central-enfermagem.css,Criação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/css/fluent.css,Criação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/css/inicio.css,Criação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/css/login.css,Criação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/css/prescricao-enfermaria.css,Criação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/css/prescricao-medica.css,Criação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/css/triagem-hospitalar-2.css,Criação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/js/pages/admin-funcionarios.js,Criação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/js/pages/central-enfermagem.js,Criação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/js/pages/inicio.js,Criação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/js/pages/login.js,Criação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/js/pages/prescricao-enfermaria.js,Criação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/js/pages/prescricao-medica.js,Criação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/js/pages/triagem-hospitalar-2.js,Criação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/pages/admin-funcionarios.html,Modificação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/pages/central-enfermagem.html,Modificação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/pages/inicio.html,Modificação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/pages/login.html,Modificação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/pages/prescricao-enfermaria.html,Modificação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/pages/prescricao-medica.html,Modificação
+2026-11-21 15:08:19 -0400,Luarbtw,separado html do css,a10397b26eb24b0d9335a73fca950cc1b1171ce3,https://github.com/EdsonBenedetto/DoseSafe/commit/a10397b26eb24b0d9335a73fca950cc1b1171ce3,src/pages/triagem-hospitalar (2).html,Modificação
+2026-11-21 15:13:23 -0400,Luarbtw,tema escuro adicionado ao css,933a38c2cce3946d6b445d06db9d0d0fb60330a8,https://github.com/EdsonBenedetto/DoseSafe/commit/933a38c2cce3946d6b445d06db9d0d0fb60330a8,README.md,Modificação
+2026-11-21 15:13:23 -0400,Luarbtw,tema escuro adicionado ao css,933a38c2cce3946d6b445d06db9d0d0fb60330a8,https://github.com/EdsonBenedetto/DoseSafe/commit/933a38c2cce3946d6b445d06db9d0d0fb60330a8,src/css/theme.css,Criação
+2026-11-21 15:13:23 -0400,Luarbtw,tema escuro adicionado ao css,933a38c2cce3946d6b445d06db9d0d0fb60330a8,https://github.com/EdsonBenedetto/DoseSafe/commit/933a38c2cce3946d6b445d06db9d0d0fb60330a8,src/js/theme.js,Criação
+2026-11-21 15:13:23 -0400,Luarbtw,tema escuro adicionado ao css,933a38c2cce3946d6b445d06db9d0d0fb60330a8,https://github.com/EdsonBenedetto/DoseSafe/commit/933a38c2cce3946d6b445d06db9d0d0fb60330a8,src/pages/admin-funcionarios.html,Modificação
+2026-11-21 15:13:23 -0400,Luarbtw,tema escuro adicionado ao css,933a38c2cce3946d6b445d06db9d0d0fb60330a8,https://github.com/EdsonBenedetto/DoseSafe/commit/933a38c2cce3946d6b445d06db9d0d0fb60330a8,src/pages/central-enfermagem.html,Modificação
+2026-11-21 15:13:23 -0400,Luarbtw,tema escuro adicionado ao css,933a38c2cce3946d6b445d06db9d0d0fb60330a8,https://github.com/EdsonBenedetto/DoseSafe/commit/933a38c2cce3946d6b445d06db9d0d0fb60330a8,src/pages/inicio.html,Modificação
+2026-11-21 15:13:23 -0400,Luarbtw,tema escuro adicionado ao css,933a38c2cce3946d6b445d06db9d0d0fb60330a8,https://github.com/EdsonBenedetto/DoseSafe/commit/933a38c2cce3946d6b445d06db9d0d0fb60330a8,src/pages/login.html,Modificação
+2026-11-21 15:13:23 -0400,Luarbtw,tema escuro adicionado ao css,933a38c2cce3946d6b445d06db9d0d0fb60330a8,https://github.com/EdsonBenedetto/DoseSafe/commit/933a38c2cce3946d6b445d06db9d0d0fb60330a8,src/pages/prescricao-enfermaria.html,Modificação
+2026-11-21 15:13:23 -0400,Luarbtw,tema escuro adicionado ao css,933a38c2cce3946d6b445d06db9d0d0fb60330a8,https://github.com/EdsonBenedetto/DoseSafe/commit/933a38c2cce3946d6b445d06db9d0d0fb60330a8,src/pages/prescricao-medica.html,Modificação
+2026-11-21 15:13:23 -0400,Luarbtw,tema escuro adicionado ao css,933a38c2cce3946d6b445d06db9d0d0fb60330a8,https://github.com/EdsonBenedetto/DoseSafe/commit/933a38c2cce3946d6b445d06db9d0d0fb60330a8,src/pages/triagem-hospitalar (2).html,Modificação
+2026-11-21 16:53:13 -0400,Luarbtw,adicionada sincronização da lista_ics.xlsx,46ba69decfe91a2552a879f110875e6d8b977ad8,https://github.com/EdsonBenedetto/DoseSafe/commit/46ba69decfe91a2552a879f110875e6d8b977ad8,.vscode/tasks.json,Criação
+2026-11-21 16:53:13 -0400,Luarbtw,adicionada sincronização da lista_ics.xlsx,46ba69decfe91a2552a879f110875e6d8b977ad8,https://github.com/EdsonBenedetto/DoseSafe/commit/46ba69decfe91a2552a879f110875e6d8b977ad8,README.md,Modificação
+2026-11-21 16:53:13 -0400,Luarbtw,adicionada sincronização da lista_ics.xlsx,46ba69decfe91a2552a879f110875e6d8b977ad8,https://github.com/EdsonBenedetto/DoseSafe/commit/46ba69decfe91a2552a879f110875e6d8b977ad8,docs/gc/lista_ics.xlsx,Modificação
+2026-11-21 16:53:13 -0400,Luarbtw,adicionada sincronização da lista_ics.xlsx,46ba69decfe91a2552a879f110875e6d8b977ad8,https://github.com/EdsonBenedetto/DoseSafe/commit/46ba69decfe91a2552a879f110875e6d8b977ad8,tools/sync_ics.py,Criação
+2026-11-21 17:04:22 -0400,Luarbtw,automação das sincronizações,7a30704e54a9af806f1722448256428f6ec7988e,https://github.com/EdsonBenedetto/DoseSafe/commit/7a30704e54a9af806f1722448256428f6ec7988e,README.md,Modificação
+2026-11-21 17:04:22 -0400,Luarbtw,automação das sincronizações,7a30704e54a9af806f1722448256428f6ec7988e,https://github.com/EdsonBenedetto/DoseSafe/commit/7a30704e54a9af806f1722448256428f6ec7988e,tools/__pycache__/sync_ics.cpython-314.pyc,Criação
+2026-11-21 17:04:22 -0400,Luarbtw,automação das sincronizações,7a30704e54a9af806f1722448256428f6ec7988e,https://github.com/EdsonBenedetto/DoseSafe/commit/7a30704e54a9af806f1722448256428f6ec7988e,tools/sync_ics.py,Modificação
+2026-11-21 17:15:34 -0400,Luarbtw,correção na tabela,517b2d9b22218defe67781a2a71d6ccf1e18802e,https://github.com/EdsonBenedetto/DoseSafe/commit/517b2d9b22218defe67781a2a71d6ccf1e18802e,docs/gc/lista_ics.xlsx,Modificação
+2026-11-21 17:39:21 -0400,Luarbtw,nome de arquivo html atualizado,0a77e3d39b54a968b95527c783740ff642e1f62c,https://github.com/EdsonBenedetto/DoseSafe/commit/0a77e3d39b54a968b95527c783740ff642e1f62c,docs/gc/lista_ics.xlsx,Modificação
+2026-11-21 17:39:21 -0400,Luarbtw,nome de arquivo html atualizado,0a77e3d39b54a968b95527c783740ff642e1f62c,https://github.com/EdsonBenedetto/DoseSafe/commit/0a77e3d39b54a968b95527c783740ff642e1f62c,src/pages/triagem-hospitalar (2).html → src/pages/triagem-hospitalar.html,Renomeação
+2026-11-21 17:42:17 -0400,Luarbtw,correção da tabela,1b49be2512aa6d2482cbd5cd197aa39a4f0434ff,https://github.com/EdsonBenedetto/DoseSafe/commit/1b49be2512aa6d2482cbd5cd197aa39a4f0434ff,docs/gc/.~lock.lista_ics.xlsx#,Criação
+2026-11-21 17:42:17 -0400,Luarbtw,correção da tabela,1b49be2512aa6d2482cbd5cd197aa39a4f0434ff,https://github.com/EdsonBenedetto/DoseSafe/commit/1b49be2512aa6d2482cbd5cd197aa39a4f0434ff,docs/gc/lista_ics.xlsx,Modificação
+2026-11-21 17:44:01 -0400,Luarbtw,.,fed9bac06a9462c29aedf85f8f6d33dce0dbe65c,https://github.com/EdsonBenedetto/DoseSafe/commit/fed9bac06a9462c29aedf85f8f6d33dce0dbe65c,docs/gc/.~lock.lista_ics.xlsx#,Exclusão
+2026-11-22 15:37:10 -0400,Edson brahyn,Atualizando plano_projeto e doc_requisitos,77e097785602896c68d4d228ace0d77c21bad693,https://github.com/EdsonBenedetto/DoseSafe/commit/77e097785602896c68d4d228ace0d77c21bad693,docs/gerencia_projeto/Plano_de_Projeto_DoseSafe.pdf,Criação
+2026-11-22 15:37:10 -0400,Edson brahyn,Atualizando plano_projeto e doc_requisitos,77e097785602896c68d4d228ace0d77c21bad693,https://github.com/EdsonBenedetto/DoseSafe/commit/77e097785602896c68d4d228ace0d77c21bad693,docs/gerencia_projeto/plano_projeto.docx,Exclusão
+2026-11-22 15:37:10 -0400,Edson brahyn,Atualizando plano_projeto e doc_requisitos,77e097785602896c68d4d228ace0d77c21bad693,https://github.com/EdsonBenedetto/DoseSafe/commit/77e097785602896c68d4d228ace0d77c21bad693,docs/requisitos/doc_requisitos.pdf,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
+Triagens e prescrições agora são salvas no armazenamento local do navegador.
+As telas exibem erro se não conseguirem gravar.
+Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
+Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
+Os fluxos continuam independentes.
+Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,README.md,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
+Triagens e prescrições agora são salvas no armazenamento local do navegador.
+As telas exibem erro se não conseguirem gravar.
+Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
+Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
+Os fluxos continuam independentes.
+Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/auth.js,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
+Triagens e prescrições agora são salvas no armazenamento local do navegador.
+As telas exibem erro se não conseguirem gravar.
+Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
+Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
+Os fluxos continuam independentes.
+Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/data.js,Criação
+2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
+Triagens e prescrições agora são salvas no armazenamento local do navegador.
+As telas exibem erro se não conseguirem gravar.
+Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
+Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
+Os fluxos continuam independentes.
+Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/medicamentos.js,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
+Triagens e prescrições agora são salvas no armazenamento local do navegador.
+As telas exibem erro se não conseguirem gravar.
+Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
+Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
+Os fluxos continuam independentes.
+Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/pages/admin-funcionarios.js,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
+Triagens e prescrições agora são salvas no armazenamento local do navegador.
+As telas exibem erro se não conseguirem gravar.
+Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
+Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
+Os fluxos continuam independentes.
+Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/pages/prescricao-enfermaria.js,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
+Triagens e prescrições agora são salvas no armazenamento local do navegador.
+As telas exibem erro se não conseguirem gravar.
+Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
+Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
+Os fluxos continuam independentes.
+Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/pages/prescricao-medica.js,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
+Triagens e prescrições agora são salvas no armazenamento local do navegador.
+As telas exibem erro se não conseguirem gravar.
+Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
+Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
+Os fluxos continuam independentes.
+Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/pages/triagem-hospitalar-2.js,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
+Triagens e prescrições agora são salvas no armazenamento local do navegador.
+As telas exibem erro se não conseguirem gravar.
+Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
+Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
+Os fluxos continuam independentes.
+Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/pages/prescricao-enfermaria.html,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
+Triagens e prescrições agora são salvas no armazenamento local do navegador.
+As telas exibem erro se não conseguirem gravar.
+Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
+Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
+Os fluxos continuam independentes.
+Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/pages/prescricao-medica.html,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
+Triagens e prescrições agora são salvas no armazenamento local do navegador.
+As telas exibem erro se não conseguirem gravar.
+Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
+Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
+Os fluxos continuam independentes.
+Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/pages/triagem-hospitalar.html,Modificação
+2026-11-24 21:06:53 -0400,Luarbtw,atualização da lista de mudanças,d931ec89f936a8a54e4c0c01c3bd531f58c7edff,https://github.com/EdsonBenedetto/DoseSafe/commit/d931ec89f936a8a54e4c0c01c3bd531f58c7edff,docs/gc/lista_ics.xlsx,Modificação
+2026-11-24 21:10:42 -0400,Edson brahyn,Versões nova no docss,7a48ec95a0dfe27fb186b66e989dbb5678809cce,https://github.com/EdsonBenedetto/DoseSafe/commit/7a48ec95a0dfe27fb186b66e989dbb5678809cce,docs/gerencia_projeto/Plano_de_Projeto_DoseSafe.pdf,Exclusão
+2026-11-24 21:10:42 -0400,Edson brahyn,Versões nova no docss,7a48ec95a0dfe27fb186b66e989dbb5678809cce,https://github.com/EdsonBenedetto/DoseSafe/commit/7a48ec95a0dfe27fb186b66e989dbb5678809cce,docs/gerencia_projeto/Plano_projeto.pdf,Criação
+2026-11-24 21:10:42 -0400,Edson brahyn,Versões nova no docss,7a48ec95a0dfe27fb186b66e989dbb5678809cce,https://github.com/EdsonBenedetto/DoseSafe/commit/7a48ec95a0dfe27fb186b66e989dbb5678809cce,docs/requisitos/ERS.pdf,Criação
+2026-11-24 21:10:42 -0400,Edson brahyn,Versões nova no docss,7a48ec95a0dfe27fb186b66e989dbb5678809cce,https://github.com/EdsonBenedetto/DoseSafe/commit/7a48ec95a0dfe27fb186b66e989dbb5678809cce,docs/requisitos/doc_requisitos.pdf,Exclusão
+2026-11-24 21:30:38 -0400,Luarbtw,atualização da tabela_mudanças,ac12fafba7b11d77251e390ccc79c836b7954bc3,https://github.com/EdsonBenedetto/DoseSafe/commit/ac12fafba7b11d77251e390ccc79c836b7954bc3,docs/gc/lista_ics.xlsx,Exclusão
+2026-11-24 21:30:38 -0400,Luarbtw,atualização da tabela_mudanças,ac12fafba7b11d77251e390ccc79c836b7954bc3,https://github.com/EdsonBenedetto/DoseSafe/commit/ac12fafba7b11d77251e390ccc79c836b7954bc3,docs/gc/tabela_mudanças.xlsx,Criação
+2026-11-24 21:37:30 -0400,Luarbtw,atualização dos de triagem-hospitalar,8b0f19e73a47f1c03668b154191da30998437d4e,https://github.com/EdsonBenedetto/DoseSafe/commit/8b0f19e73a47f1c03668b154191da30998437d4e,README.md,Modificação
+2026-11-24 21:37:30 -0400,Luarbtw,atualização dos de triagem-hospitalar,8b0f19e73a47f1c03668b154191da30998437d4e,https://github.com/EdsonBenedetto/DoseSafe/commit/8b0f19e73a47f1c03668b154191da30998437d4e,src/css/triagem-hospitalar-2.css → src/css/triagem-hospitalar.css,Renomeação
+2026-11-24 21:37:30 -0400,Luarbtw,atualização dos de triagem-hospitalar,8b0f19e73a47f1c03668b154191da30998437d4e,https://github.com/EdsonBenedetto/DoseSafe/commit/8b0f19e73a47f1c03668b154191da30998437d4e,src/js/pages/triagem-hospitalar-2.js → src/js/pages/triagem-hospitalar.js,Renomeação
+2026-11-24 21:37:30 -0400,Luarbtw,atualização dos de triagem-hospitalar,8b0f19e73a47f1c03668b154191da30998437d4e,https://github.com/EdsonBenedetto/DoseSafe/commit/8b0f19e73a47f1c03668b154191da30998437d4e,src/pages/triagem-hospitalar.html,Modificação
+2026-11-24 21:37:30 -0400,Luarbtw,atualização dos de triagem-hospitalar,8b0f19e73a47f1c03668b154191da30998437d4e,https://github.com/EdsonBenedetto/DoseSafe/commit/8b0f19e73a47f1c03668b154191da30998437d4e,tools/sync_ics.py,Modificação
+2026-11-24 21:40:38 -0400,Luarbtw,tabela atualizada,18417f2f9cd485958fc35a3be2004deb0b99a01d,https://github.com/EdsonBenedetto/DoseSafe/commit/18417f2f9cd485958fc35a3be2004deb0b99a01d,docs/gc/tabela_mudanças.xlsx,Modificação
+2026-11-25 08:31:09 -0400,Edson brahyn,Revisão final,e5117310d1c455891759e4a83f3773b9ac72a3f8,https://github.com/EdsonBenedetto/DoseSafe/commit/e5117310d1c455891759e4a83f3773b9ac72a3f8,docs/gc/Lista_ics.xlsx,Criação
+2026-11-25 08:31:09 -0400,Edson brahyn,Revisão final,e5117310d1c455891759e4a83f3773b9ac72a3f8,https://github.com/EdsonBenedetto/DoseSafe/commit/e5117310d1c455891759e4a83f3773b9ac72a3f8,tests/README.md,Exclusão
+2026-11-27 14:39:26 -0400,Edson brahyn,mudança de nomeclatura,b3433c83e6c1be8910a742418c98c2312ac0fbf0,https://github.com/EdsonBenedetto/DoseSafe/commit/b3433c83e6c1be8910a742418c98c2312ac0fbf0,.vscode/settings.json,Criação
+2026-11-27 14:39:26 -0400,Edson brahyn,mudança de nomeclatura,b3433c83e6c1be8910a742418c98c2312ac0fbf0,https://github.com/EdsonBenedetto/DoseSafe/commit/b3433c83e6c1be8910a742418c98c2312ac0fbf0,docs/gerencia_projeto/Plano_projeto.pdf → docs/planejamento/Plano_projeto.pdf,Renomeação
+2026-11-27 15:42:42 -0400,Edson brahyn,"docs(ics): adiciona colunas, novos itens e atualiza versoes na tabela",9ce3475545085c478de95e4cc1fa425f505e0373,https://github.com/EdsonBenedetto/DoseSafe/commit/9ce3475545085c478de95e4cc1fa425f505e0373,.gitignore,Modificação
+2026-11-27 15:42:42 -0400,Edson brahyn,"docs(ics): adiciona colunas, novos itens e atualiza versoes na tabela",9ce3475545085c478de95e4cc1fa425f505e0373,https://github.com/EdsonBenedetto/DoseSafe/commit/9ce3475545085c478de95e4cc1fa425f505e0373,docs/gc/Lista_ics.xlsx,Modificação
+2026-11-27 19:04:58 -0400,Felipe Andrade Salem,"Formulario_Solicitacao_de_Mudanca.xlsx
+
+Adicionado Formulario de Solicitação de Mudanças.",1ab27f433486f673601f7296f301aea8a4315459,https://github.com/EdsonBenedetto/DoseSafe/commit/1ab27f433486f673601f7296f301aea8a4315459,docs/gc/Formulario_Solicitacao_de_Mudanca.xlsx,Criação
+2026-11-27 19:24:23 -0400,Vinicius Martins,Atualizando,2c46dbd18dffc1b82edf71f01cd60d20cb27cf46,https://github.com/EdsonBenedetto/DoseSafe/commit/2c46dbd18dffc1b82edf71f01cd60d20cb27cf46,(nenhum arquivo listado pela API),Sem arquivos listados
+2026-11-27 20:01:52 -0400,Felipe Andrade Salem,"Delete docs/gc/Formulario_Solicitacao_de_Mudanca.xlsx
+
+Formulario_Solicitacao_de_Mudanca.xlsx deletado por ter a mesma função do documento tabela_mudanças.xlsx",99965c870b9d43d7ca9bd51b95b43caf74376674,https://github.com/EdsonBenedetto/DoseSafe/commit/99965c870b9d43d7ca9bd51b95b43caf74376674,docs/gc/Formulario_Solicitacao_de_Mudanca.xlsx,Exclusão
+2026-11-27 20:20:20 -0400,Vinicius Martins,Criação da pasta tests para casos de testes da documentação relacionada,46b0a9ee2bc12800a72ece0c1863e7a26774f5d4,https://github.com/EdsonBenedetto/DoseSafe/commit/46b0a9ee2bc12800a72ece0c1863e7a26774f5d4,tests/README.md,Criação
+2026-11-27 21:25:20 -0400,Edson brahyn,Atualizando,12fb3c1260cd1b34a0ddb402bcb1c050d3ef7372,https://github.com/EdsonBenedetto/DoseSafe/commit/12fb3c1260cd1b34a0ddb402bcb1c050d3ef7372,COMMITS.csv,Exclusão
+2026-11-27 21:35:26 -0400,Felipe Andrade Salem,"Atualização do ERS
+
+Criação da pasta Requisitos",fce11f0a199b5e27fbe1d177a539e68a4896f4bc,https://github.com/EdsonBenedetto/DoseSafe/commit/fce11f0a199b5e27fbe1d177a539e68a4896f4bc,docs/Requisitos/README,Criação
+2026-11-27 21:36:18 -0400,Felipe Andrade Salem,"Add files via upload
+
+Nova versão 2.0 do ERS adcionada.",7428162fa0cfc3a901e5d57f7bdd99d3496f6fd8,https://github.com/EdsonBenedetto/DoseSafe/commit/7428162fa0cfc3a901e5d57f7bdd99d3496f6fd8,docs/Requisitos/ERS.pdf,Criação
+2026-11-27 22:01:56 -0400,Luarbtw,.yml atualizado,a1a72ed040cf31b24c9e82bd896675f5f9f874a5,https://github.com/EdsonBenedetto/DoseSafe/commit/a1a72ed040cf31b24c9e82bd896675f5f9f874a5,.github/workflows/commits.yml,Modificação
