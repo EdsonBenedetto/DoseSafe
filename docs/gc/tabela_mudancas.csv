@@ -172,3 +172,5 @@ Criação da pasta Requisitos",fce11f0a199b5e27fbe1d177a539e68a4896f4bc,https://
 
 Nova versão 2.0 do ERS adcionada.",7428162fa0cfc3a901e5d57f7bdd99d3496f6fd8,https://github.com/EdsonBenedetto/DoseSafe/commit/7428162fa0cfc3a901e5d57f7bdd99d3496f6fd8,docs/Requisitos/ERS.pdf,Criação
 2026-11-27 22:01:56 -0400,Luarbtw,.yml atualizado,a1a72ed040cf31b24c9e82bd896675f5f9f874a5,https://github.com/EdsonBenedetto/DoseSafe/commit/a1a72ed040cf31b24c9e82bd896675f5f9f874a5,.github/workflows/commits.yml,Modificação
+2026-11-29 20:19:01 -0400,Luarbtw,automação de tabela_mudancas.csv alterado,0d7e94348d6497718018f8bbd3106b73454c400b,https://github.com/EdsonBenedetto/DoseSafe/commit/0d7e94348d6497718018f8bbd3106b73454c400b,.github/scripts/atualizar_tabela.py,Criação
+2026-11-29 20:19:01 -0400,Luarbtw,automação de tabela_mudancas.csv alterado,0d7e94348d6497718018f8bbd3106b73454c400b,https://github.com/EdsonBenedetto/DoseSafe/commit/0d7e94348d6497718018f8bbd3106b73454c400b,.github/workflows/commits.yml,Modificação
