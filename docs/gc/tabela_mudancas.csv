@@ -126,83 +126,17 @@ reorganizando estrutura de diretorios e documentaca",2f94c14b7bfa004b233f3e3fb70
 2026-11-22 15:37:10 -0400,Edson brahyn,Atualizando plano_projeto e doc_requisitos,77e097785602896c68d4d228ace0d77c21bad693,https://github.com/EdsonBenedetto/DoseSafe/commit/77e097785602896c68d4d228ace0d77c21bad693,docs/gerencia_projeto/Plano_de_Projeto_DoseSafe.pdf,Criação
 2026-11-22 15:37:10 -0400,Edson brahyn,Atualizando plano_projeto e doc_requisitos,77e097785602896c68d4d228ace0d77c21bad693,https://github.com/EdsonBenedetto/DoseSafe/commit/77e097785602896c68d4d228ace0d77c21bad693,docs/gerencia_projeto/plano_projeto.docx,Exclusão
 2026-11-22 15:37:10 -0400,Edson brahyn,Atualizando plano_projeto e doc_requisitos,77e097785602896c68d4d228ace0d77c21bad693,https://github.com/EdsonBenedetto/DoseSafe/commit/77e097785602896c68d4d228ace0d77c21bad693,docs/requisitos/doc_requisitos.pdf,Modificação
-2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
-Triagens e prescrições agora são salvas no armazenamento local do navegador.
-As telas exibem erro se não conseguirem gravar.
-Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
-Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
-Os fluxos continuam independentes.
-Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,README.md,Modificação
-2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
-Triagens e prescrições agora são salvas no armazenamento local do navegador.
-As telas exibem erro se não conseguirem gravar.
-Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
-Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
-Os fluxos continuam independentes.
-Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/auth.js,Modificação
-2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
-Triagens e prescrições agora são salvas no armazenamento local do navegador.
-As telas exibem erro se não conseguirem gravar.
-Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
-Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
-Os fluxos continuam independentes.
-Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/data.js,Criação
-2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
-Triagens e prescrições agora são salvas no armazenamento local do navegador.
-As telas exibem erro se não conseguirem gravar.
-Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
-Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
-Os fluxos continuam independentes.
-Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/medicamentos.js,Modificação
-2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
-Triagens e prescrições agora são salvas no armazenamento local do navegador.
-As telas exibem erro se não conseguirem gravar.
-Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
-Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
-Os fluxos continuam independentes.
-Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/pages/admin-funcionarios.js,Modificação
-2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
-Triagens e prescrições agora são salvas no armazenamento local do navegador.
-As telas exibem erro se não conseguirem gravar.
-Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
-Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
-Os fluxos continuam independentes.
-Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/pages/prescricao-enfermaria.js,Modificação
-2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
-Triagens e prescrições agora são salvas no armazenamento local do navegador.
-As telas exibem erro se não conseguirem gravar.
-Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
-Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
-Os fluxos continuam independentes.
-Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/pages/prescricao-medica.js,Modificação
-2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
-Triagens e prescrições agora são salvas no armazenamento local do navegador.
-As telas exibem erro se não conseguirem gravar.
-Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
-Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
-Os fluxos continuam independentes.
-Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/pages/triagem-hospitalar-2.js,Modificação
-2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
-Triagens e prescrições agora são salvas no armazenamento local do navegador.
-As telas exibem erro se não conseguirem gravar.
-Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
-Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
-Os fluxos continuam independentes.
-Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/pages/prescricao-enfermaria.html,Modificação
-2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
-Triagens e prescrições agora são salvas no armazenamento local do navegador.
-As telas exibem erro se não conseguirem gravar.
-Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
-Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
-Os fluxos continuam independentes.
-Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/pages/prescricao-medica.html,Modificação
-2026-11-24 21:03:15 -0400,Luarbtw,"orrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.
-Triagens e prescrições agora são salvas no armazenamento local do navegador.
-As telas exibem erro se não conseguirem gravar.
-Os dados do profissional nos cabeçalhos e registros usam a sessão autenticada, em vez de nomes fixos.
-Atualizei o README e os avisos das telas para deixar claro que não há banco de dados, prontuário eletrônico nem envio automático entre módulos.
-Os fluxos continuam independentes.
-Os botões “Voltar ao Painel” agora navegam para a página inicial.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/pages/triagem-hospitalar.html,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"Corrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,README.md,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"Corrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/auth.js,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"Corrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/data.js,Criação
+2026-11-24 21:03:15 -0400,Luarbtw,"Corrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/medicamentos.js,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"Corrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/pages/admin-funcionarios.js,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"Corrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/pages/prescricao-enfermaria.js,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"Corrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/pages/prescricao-medica.js,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"Corrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/js/pages/triagem-hospitalar-2.js,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"Corrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/pages/prescricao-enfermaria.html,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"Corrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/pages/prescricao-medica.html,Modificação
+2026-11-24 21:03:15 -0400,Luarbtw,"Corrigi o caminho da triagem; o atalho da página inicial agora aponta para triagem-hospitalar.html.",69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,https://github.com/EdsonBenedetto/DoseSafe/commit/69d1d6d7ebaae2d55bbcacaf56fe6a715c45e40e,src/pages/triagem-hospitalar.html,Modificação
 2026-11-24 21:06:53 -0400,Luarbtw,atualização da lista de mudanças,d931ec89f936a8a54e4c0c01c3bd531f58c7edff,https://github.com/EdsonBenedetto/DoseSafe/commit/d931ec89f936a8a54e4c0c01c3bd531f58c7edff,docs/gc/lista_ics.xlsx,Modificação
 2026-11-24 21:10:42 -0400,Edson brahyn,Versões nova no docss,7a48ec95a0dfe27fb186b66e989dbb5678809cce,https://github.com/EdsonBenedetto/DoseSafe/commit/7a48ec95a0dfe27fb186b66e989dbb5678809cce,docs/gerencia_projeto/Plano_de_Projeto_DoseSafe.pdf,Exclusão
 2026-11-24 21:10:42 -0400,Edson brahyn,Versões nova no docss,7a48ec95a0dfe27fb186b66e989dbb5678809cce,https://github.com/EdsonBenedetto/DoseSafe/commit/7a48ec95a0dfe27fb186b66e989dbb5678809cce,docs/gerencia_projeto/Plano_projeto.pdf,Criação
