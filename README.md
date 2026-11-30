@@ -1,37 +1,59 @@
-DoseSafe
+# DoseSafe
 
-O DoseSafe é um software voltado à segurança no uso de medicamentos em ambientes hospitalares, desenvolvido para auxiliar na identificação e prevenção de riscos durante o processo de prescrição e administração de medicamentos.
+Protótipo acadêmico de apoio à segurança no uso de medicamentos em ambiente hospitalar. O sistema reúne telas de triagem, prescrição e administração de medicamentos, com alertas configuráveis para apoiar a conferência profissional.
 
-O protótipo apresenta telas para triagem, prescrição médica e conferência pela enfermaria. Nesta versão, esses fluxos são demonstrações independentes e não compartilham registros entre si nem se conectam a um prontuário eletrônico.
+> **Uso demonstrativo:** o DoseSafe não substitui avaliação clínica, protocolos institucionais, fontes farmacológicas validadas nem um prontuário eletrônico. As regras e os dados cadastrados são exemplos locais e não devem orientar atendimento real.
 
-Durante a prescrição, o DoseSafe realiza verificações automáticas para identificar possíveis situações de risco, como:
+## Funcionalidades
 
-Doses superiores aos limites definidos de acordo com o peso do paciente;
-Incompatibilidades relacionadas à via de administração;
-Possíveis trocas entre medicamentos semelhantes, conhecidos como LASA (Look-Alike/Sound-Alike).
+- **Autenticação demonstrativa e permissões por setor:** acesso às telas conforme o perfil cadastrado, além de uma área administrativa para funcionários e medicamentos.
+- **Triagem hospitalar:** registro dos dados do paciente, sinais vitais, sintomas e classificação inicial de risco.
+- **Prescrição médica:** cadastro e revisão de medicamentos, com alertas da base local de segurança.
+- **Prescrição para enfermaria:** organização de doses e horários, envio demonstrativo à enfermaria e registro de administrações.
+- **Central de enfermagem:** filas demonstrativas de medicação e reavaliação, com registro de medicamento administrado ou não administrado.
+- **Verificações configuráveis:** alertas de dose máxima e dose por peso, restrições de via, alergias relacionadas e informações cadastradas sobre contraindicações. Medicamentos fora da base também geram um aviso para conferência manual.
+- **Tema claro/escuro:** preferência salva no navegador.
 
-Quando uma situação de risco é identificada, o sistema emite um alerta ao usuário responsável, possibilitando que o problema seja analisado antes da administração do medicamento.
+Os fluxos ainda não formam um processo clínico integrado: triagens, prescrições médicas, prescrições da enfermaria e registros da central usam dados locais separados. Não há integração com prontuário, comunicação entre dispositivos ou sincronização entre essas telas.
 
-O DoseSafe também possui autenticação demonstrativa e controle de acesso por perfil. Cadastros, medicamentos, tema, triagens e prescrições são guardados no armazenamento local do navegador; não há banco de dados ou autenticação segura entre usuários nesta etapa. Os dados não são sincronizados entre navegadores ou dispositivos.
+## Como executar
 
-Objetivo: evoluir o protótipo para uma solução capaz de fornecer uma camada adicional de segurança ao processo de utilização de medicamentos, auxiliando profissionais na identificação de possíveis incompatibilidades e riscos relacionados às prescrições.
+O projeto é composto por HTML, CSS e JavaScript sem etapa de build ou dependências de pacote. Na raiz do repositório, inicie um servidor HTTP local com Python:
 
-## Organização do código
+```bash
+python3 -m http.server 8000
+```
 
-As páginas continuam independentes, mas a apresentação e o comportamento ficam em arquivos próprios:
+Abra `http://localhost:8000/src/pages/login.html` no navegador. Também é possível servir o projeto por uma extensão de servidor local no editor.
 
-- `src/pages/`: estrutura HTML de cada tela;
-- `src/css/base.css`: tokens e regras visuais compartilhadas;
-- `src/css/fluent.css`: camada visual comum inspirada no Fluent;
-- `src/css/theme.css` e `src/js/theme.js`: tema claro/escuro com preferência salva no navegador;
-- `src/css/<tela>.css`: estilos específicos de cada tela;
-- `src/js/auth.js`, `src/js/data.js` e `src/js/medicamentos.js`: serviços compartilhados de autenticação, armazenamento local e regras de medicamentos;
-- `src/js/pages/<tela>.js`: interações específicas de cada tela.
+### Acessos de demonstração
 
-Os dados continuam armazenados no navegador nesta etapa. A próxima evolução pode introduzir módulos ES e uma ferramenta de build (por exemplo, Vite), mantendo uma migração gradual das telas; para compartilhamento de dados e autenticação segura entre usuários, será necessário também um backend.
+| Perfil | Matrícula | Senha |
+| --- | --- | --- |
+| Administrador | `admin` | `admin` |
+| Enfermagem | `1001` | `1234` |
+| Médico | `CRM55512` | `1234` |
 
-### Sincronização automática da lista de ICs
+A tela de login também oferece entrada em modo de demonstração. Os cadastros iniciais de funcionários são definidos em `src/js/auth.js`; a administração permite manter funcionários e medicamentos no navegador.
 
-O workspace do VS Code inicia `tools/sync_ics.py --watch` ao ser aberto. O sincronizador atualiza a planilha `docs/gc/tabela_mudanças.xlsx`, observa mudanças nos arquivos associados a um IC e também commits novos; nos dois casos, registra `Gustavo Farias` como responsável. Essa atribuição segue a convenção definida pela equipe; o sistema de arquivos não identifica a pessoa que editou o arquivo. Como o commit já foi concluído quando detectado, a atualização da planilha fica como alteração local para um commit posterior. Na primeira abertura, autorize a execução da tarefa automática do workspace se o VSCode solicitar.
+## Organização do repositório
 
-Para executar manualmente uma sincronização, use `python3 tools/sync_ics.py`. A planilha deve estar fechada durante a gravação; se estiver aberta no LibreOffice, o sincronizador aguarda o fechamento antes de aplicar a atualização. O modo contínuo pode ser encerrado com `Ctrl+C` no terminal da tarefa.
+- `src/pages/`: páginas HTML do login, início, triagem, prescrição, enfermagem e administração.
+- `src/css/`: estilos compartilhados (`base.css`, `fluent.css`, `theme.css`) e estilos específicos de cada tela.
+- `src/js/`: autenticação, acesso a dados locais, tema e base/regras de medicamentos.
+- `src/js/pages/`: interações específicas das telas.
+- `tests/`: documentação e planilha de casos de teste.
+- `docs/`: requisitos, planejamento e documentação de configuração; `docs/gc/tabela_mudancas.csv` registra alterações e `docs/gc/Lista_ics.xlsx` lista itens de configuração.
+- `.github/workflows/commits.yml`: automação que registra commits na tabela CSV de mudanças.
+
+### Dados e limitações técnicas
+
+Cadastros, medicamentos, triagens, prescrições e preferências são gravados no `localStorage` do navegador. A sessão de demonstração usa `sessionStorage`. Os dados ficam restritos ao perfil do navegador e à origem usada para acessar o projeto; limpar os dados do navegador pode apagá-los. A autenticação e as permissões são implementadas no cliente, sem segurança adequada para uso real ou compartilhamento entre profissionais.
+
+As verificações dependem exclusivamente dos limites e informações preenchidos na base local de medicamentos. Elas não validam uma prescrição contra fontes clínicas externas e não cobrem automaticamente todos os riscos farmacológicos. Um alerta ou a ausência dele não deve ser interpretado como autorização clínica.
+
+## Histórico de mudanças e itens de configuração
+
+`docs/gc/tabela_mudancas.csv` é o histórico de mudanças do repositório. Em pushes para `main`, o workflow `.github/workflows/commits.yml` acrescenta ao CSV os commits e arquivos alterados, consultando a API do GitHub.
+
+`docs/gc/Lista_ics.xlsx` é a planilha de itens de configuração.
